@@ -1,0 +1,10 @@
+{
+  "libraries": [
+    {
+      "name": "mysql:mysql-connector-java:8.0.33"
+    },
+    {
+      "name": "com.zaxxer:HikariCP:5.0.1"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+# Ignore Maven build output
+**/target/
+**/build/
+
+# Ignore IDE settings
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+
+# Ignore OS junk
+.DS_Store
+Thumbs.db

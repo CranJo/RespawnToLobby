@@ -1,0 +1,27 @@
+database:
+  host: localhost
+  port: 3306
+  database: database
+  username: username
+  password: password
+
+# IMPORTANT: Set this differently for each server!
+# On survival server: "survival"
+# On lobby server: "lobby"  
+# On duels server: "duels"
+server-name-override: "lobby"
+
+# Name of your lobby server (must match above!)
+lobby-name: "lobby"
+
+# Which servers should send players to lobby when they die?
+# Must match server-name-override exactly!
+survival-servers:
+  - "survival"
+  - "duels"
+  # Add other servers where players should respawn in lobby
+
+# Queue settings
+queue:
+  batch-size: 10
+  batch-delay-ms: 200

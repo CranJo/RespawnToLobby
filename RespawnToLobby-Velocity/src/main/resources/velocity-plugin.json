@@ -1,0 +1,8 @@
+{
+  "id": "respawntolobby",
+  "name": "RespawnToLobby",
+  "version": "1.0.0-RELEASE",
+  "main": "me.cranjo.respawntolobbyvelocity.RespawnToLobbyVelocity",
+  "description": "Advanced respawn system with database storage and queue management",
+  "authors": ["CranJo"]
+}

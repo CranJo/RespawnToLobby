@@ -1,0 +1,17 @@
+name: RespawnToLobby
+version: 1.0.0-RELEASE
+main: me.cranjo.respawntolobby.RespawnToLobby
+api-version: 1.21
+description: Advanced respawn system with database storage and queue management
+author: CranJo
+
+commands:
+  setlobbyspawn:
+    description: Set the lobby spawn point
+    usage: /<command>
+    permission: respawntolobby.setspawn
+
+permissions:
+  respawntolobby.setspawn:
+    description: Allows setting lobby spawn point
+    default: op
