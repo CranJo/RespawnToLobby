@@ -1,3 +1,14 @@
+/**
+ * RespawnToLobby - Reduce backend lag by offloading respawns to a lobby server.
+ * * Copyright (c) 2026 CranJo (https://github.com/CranJo)
+ * * This software is provided under a custom license. 
+ * - Private/Internal use and modifications are allowed.
+ * - Public redistribution or re-uploading is STRICTLY PROHIBITED.
+ * - Commercial use or sale of this software is NOT PERMITTED.
+ * * For the full terms and conditions, please see the LICENSE file in the project root.
+ * GitHub: https://github.com/CranJo/RespawnToLobby
+ */
+
 package me.cranjo.respawntolobby;
 
 import org.bukkit.command.Command;
