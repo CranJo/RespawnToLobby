@@ -17,7 +17,7 @@
 ---
 
 ## 📖 Description
-Stop creating "Lobby Worlds" inside your survival servers. **RespawnToLobby** creates a bridge between your survival backend server and your lobby backend, ensuring players are teleported across the network instantly. It's the cleanest way to manage a high-traffic network without cluttering your game worlds, allowing for a better-looking, dedicated lobby server.
+Stop creating "Lobby Worlds" inside your survival servers. **RespawnToLobby** creates a bridge between your survival backend server and your lobby backend. By utilizing an intelligent batch-queue system, it processes players the moment they click respawn, ensuring they are moved across the network efficiently and reliably. It's the cleanest way to manage a high-traffic network without cluttering your game worlds, allowing for a better-looking, dedicated lobby server.
 
 ## 📥 Installation
 
